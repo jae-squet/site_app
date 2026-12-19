@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SILENT QUALITY | Quality in every detail – Technology</title>
+<meta name="description" content="SILENT QUALITY is a Tanzanian technology company building software, video, UI/UX design and audio. Home of Tales Player, Silent Studio and Tales Studio.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="author" content="SILENT QUALITY">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#F7F7FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111827" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://silentquality.netlify.app/">
+<link rel="alternate" hreflang="en" href="https://silentquality.netlify.app/">
+<link rel="alternate" hreflang="sw" href="https://silentquality.netlify.app/sw/">
+<link rel="alternate" hreflang="x-default" href="https://silentquality.netlify.app/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SILENT QUALITY">
+<meta property="og:title" content="SILENT QUALITY | Quality in every detail – Technology">
+<meta property="og:description" content="SILENT QUALITY is a Tanzanian technology company building software, video, UI/UX design and audio. Home of Tales Player, Silent Studio and Tales Studio.">
+<meta property="og:url" content="https://silentquality.netlify.app/">
+<meta property="og:image" content="https://silentquality.netlify.app/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SILENT QUALITY – Quality in every detail.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sw_TZ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SILENT QUALITY | Quality in every detail – Technology">
+<meta name="twitter:description" content="SILENT QUALITY is a Tanzanian technology company building software, video, UI/UX design and audio. Home of Tales Player, Silent Studio and Tales Studio.">
+<meta name="twitter:image" content="https://silentquality.netlify.app/assets/img/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap"></noscript>
+<script>try{var t=JSON.parse(localStorage.getItem('flutter.sq_theme'));if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<style>
+:root{--bg:#F7F7FA;--bg-alt:#F8F8F8;--surface:#FFFFFF;--surface-i:#E8EEF6;--text:#172033;--text2:#526074;--muted:#5F6B7E;--border:#D9E0EA;--border-s:#7F8DA3;--accent:#2864B5;--on-accent:#FFFFFF;--ok:#1B7F4B;--shadow:rgba(23,32,51,.08);--fd:Manrope,Roboto,Arial,sans-serif;--fb:Inter,Roboto,Arial,sans-serif;color-scheme:light}
+:root[data-theme=dark]{--bg:#111827;--bg-alt:#172235;--surface:#1B2638;--surface-i:#263449;--text:#F1F5F9;--text2:#AEBBCD;--muted:#94A3B8;--border:#334155;--border-s:#64748B;--accent:#6EA8FE;--on-accent:#0B1220;--ok:#4ADE80;--shadow:rgba(241,245,249,.08);color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme]){--bg:#111827;--bg-alt:#172235;--surface:#1B2638;--surface-i:#263449;--text:#F1F5F9;--text2:#AEBBCD;--muted:#94A3B8;--border:#334155;--border-s:#64748B;--accent:#6EA8FE;--on-accent:#0B1220;--ok:#4ADE80;--shadow:rgba(241,245,249,.08);color-scheme:dark}}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text2);font:400 16px/26px var(--fb);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,ol,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+a{color:inherit;text-decoration:none}
+img,svg{display:block;max-width:100%}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:6px}
+.skip{position:absolute;left:-9999px;top:8px;z-index:100;padding:12px 20px;background:var(--accent);color:var(--on-accent);font-weight:600;border-radius:10px}
+.skip:focus{left:16px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{max-width:1280px;margin:0 auto;padding:0 20px}
+.sec{padding:72px 0}
+.alt{background:var(--bg-alt)}
+.kick{font:500 15px/20px var(--fb);letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+h1,h2,h3{font-family:var(--fd);color:var(--text)}
+h2{font-weight:600;font-size:26px;line-height:32px;letter-spacing:-.2px}
+h3{font-weight:600;font-size:20px;line-height:28px}
+.lead{max-width:560px;margin-top:12px}
+.sm{font-size:14px;line-height:22px;color:var(--muted)}
+.row{display:grid;gap:32px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:48px;padding:12px 24px;border:1px solid var(--accent);border-radius:10px;background:var(--accent);color:var(--on-accent);font:600 15px/20px var(--fb);text-align:center;transition:background .22s,border-color .22s}
+.btn:hover{background:color-mix(in srgb,var(--accent) 88%,var(--text))}
+.btn.s{background:transparent;color:var(--text);border-color:var(--border-s)}
+.btn.s:hover{background:var(--surface-i)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+/* header */
+.hdr{background:var(--bg);border-bottom:1px solid var(--border);position:relative;z-index:20}
+.hdr .wrap{display:flex;align-items:center;gap:8px;min-height:72px}
+.logo{display:flex;align-items:center;gap:10px;padding:8px 0;color:var(--text);min-width:0}
+.logo svg{flex:none;color:var(--text)}
+.logo span{font:700 15px/20px var(--fd);letter-spacing:2.2px;white-space:nowrap}
+.sp{flex:1}
+.ib{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:none;border:0;border-radius:10px;color:var(--text)}
+.ib:hover{background:var(--surface-i)}
+.ib svg{width:22px;height:22px}
+.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--border);padding:16px 20px 24px;box-shadow:0 12px 24px var(--shadow)}
+.menu.open{display:block}
+.nav{display:grid}
+.nav a{display:flex;align-items:center;min-height:52px;font:600 20px/28px var(--fd);color:var(--text)}
+.ctl{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+.seg{display:inline-flex;border:1px solid var(--border-s);border-radius:10px;overflow:hidden}
+.seg button{min-height:40px;min-width:44px;padding:0 12px;background:transparent;border:0;color:var(--text);font:600 14px/20px var(--fb)}
+.seg button+button{border-left:1px solid var(--border-s)}
+.seg button[aria-pressed=true]{background:var(--surface-i)}
+.seg svg{width:20px;height:20px;margin:auto}
+.up{padding:0 20px}
+/* hero (always dark, like hero_section.dart) */
+.hero{--accent:#6EA8FE;--text:#F1F5F9;--text2:#AEBBCD;--border-s:#64748B;--surface-i:#263449;--on-accent:#0B1220;--ok:#4ADE80;background:#0B1220;color:var(--text2);overflow:hidden;position:relative}
+.hero .wrap{display:grid;gap:24px;align-items:center;padding-top:40px;padding-bottom:24px}
+.hero :focus-visible{outline-color:#F1F5F9}
+.hero .kick{color:#AFCFFE;letter-spacing:1.8px;margin-bottom:16px}
+.hero h1{font-weight:700;font-size:40px;line-height:44px;letter-spacing:-.8px;margin-bottom:24px}
+.hero p{max-width:520px;margin-bottom:32px}
+.hero .btn:hover{background:#AFCFFE;border-color:#AFCFFE}
+.hero .btn.s:hover{background:#263449}
+.art{width:100%;container-type:inline-size}
+.art svg{width:100%;height:auto}
+.fl{animation:fl 7s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-8px)}}
+.td{font-family:var(--fd)}
+/* grid + cards */
+.grid{display:grid;gap:24px;margin-top:48px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .22s,box-shadow .22s,transform .22s}
+.card:hover{border-color:var(--accent);box-shadow:0 8px 24px var(--shadow);transform:translateY(-2px)}
+.card .im{height:180px;display:grid;place-items:center;padding:12px}
+.card .bd{padding:24px;display:flex;flex-direction:column;flex:1}
+.card h3 a::after{content:"";position:absolute;inset:0}
+.card{position:relative}
+.card p{margin-top:8px}
+.vm{position:relative;z-index:2;display:inline-flex;align-items:center;gap:8px;min-height:48px;margin-top:8px;font:600 15px/20px var(--fb);color:var(--accent)}
+.vm:hover{text-decoration:underline}
+.art-c .bd{gap:0}
+.cat{font-size:14px;line-height:22px;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+.art-c{padding:24px;display:block}
+/* intro */
+.bq{border-left:2px solid var(--accent);padding-left:24px;color:var(--text);font-size:16px}
+.bq+.btns,.bq+.btn{margin-top:24px}
+/* tree */
+.tree{display:grid;justify-items:start}
+.root{display:inline-flex;align-items:center;gap:10px;padding:16px 24px;border:1px solid var(--accent);border-radius:10px;background:var(--surface);color:var(--text)}
+.root span{font:700 15px/20px var(--fd);letter-spacing:2.2px}
+.root svg{color:var(--accent)}
+.br{position:relative;display:flex;align-items:center;gap:16px;padding:8px 0 8px 56px;width:100%}
+.br::before{content:"";position:absolute;left:24px;top:0;bottom:0;border-left:1.5px solid var(--border-s)}
+.br:last-child::before{bottom:50%}
+.br::after{content:"";position:absolute;left:24px;top:50%;width:28px;border-top:1.5px solid var(--border-s)}
+.tile{flex:none;width:48px;height:48px;padding:2px;border:1px solid var(--border);border-radius:11px;overflow:hidden;display:grid;place-items:center}
+.tile img{width:44px;height:44px;object-fit:contain}
+.br h3{font-size:20px}
+/* numbered list */
+.num li{display:flex;gap:0;padding:24px 0;border-top:1px solid var(--border)}
+.num li:last-child{border-bottom:1px solid var(--border)}
+.num b{flex:none;width:48px;font:400 14px/22px var(--fb);color:var(--accent)}
+.num p{margin-top:4px}
+.cols{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cols>div{border-top:2px solid var(--accent);padding-top:16px}
+.cols p{margin-top:8px}
+.big{font-size:34px;line-height:40px;letter-spacing:-.5px;font-weight:700;max-width:900px}
+/* announcements */
+.ann{padding:24px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);min-height:64px}
+.ann h3{display:inline}
+.ann time{margin-left:12px}
+.ann p{margin-top:12px;max-width:720px}
+/* faq */
+.faq{max-width:800px;margin-top:40px}
+.faq details{border-bottom:1px solid var(--border)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;padding:20px 0;min-height:64px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 28px/1 var(--fb);color:var(--accent);flex:none}
+.faq details[open] summary::after{content:"\2212"}
+.faq details p{padding-bottom:24px}
+/* cta + footer */
+.cta{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px;display:grid;gap:32px}
+.cta h2{font-size:34px;line-height:40px;letter-spacing:-.5px;font-weight:700}
+.cta p{margin-top:12px}
+.ft{background:var(--bg-alt);border-top:1px solid var(--border);padding:72px 0 48px}
+.ft .grid{margin-top:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}
+.fh{font:600 15px/20px var(--fb);color:var(--text);margin-bottom:12px}
+.ft li a{display:flex;align-items:center;min-height:40px;color:var(--text2)}
+.ft li a:hover{color:var(--accent);text-decoration:underline}
+.ft hr{border:0;border-top:1px solid var(--border);margin:48px 0 16px}
+.em{width:128px;height:128px;color:var(--text)}
+@media (min-width:600px){.wrap{padding:0 32px}.menu{padding:16px 32px 24px}}
+@media (min-width:905px){
+.wrap{padding:0 48px}.menu{padding:16px 48px 24px}
+body{font-size:17px;line-height:28px}
+.bq{font-size:17px}
+.sec{padding:120px 0}
+h2{font-size:36px;line-height:44px;letter-spacing:-.4px}
+h3{font-size:24px;line-height:32px}
+.hero .wrap{grid-template-columns:minmax(340px,6fr) 6fr;gap:16px;min-height:640px;padding-top:32px;padding-bottom:32px}
+.hero h1{font-size:clamp(46px,4.4vw,64px);line-height:1.08;letter-spacing:-1.2px}
+.row.i{grid-template-columns:5fr 6fr;gap:64px}
+.row.p{grid-template-columns:5fr 6fr;gap:64px}
+.row.c{grid-template-columns:4fr 7fr;gap:64px}
+.hd{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
+.big{font-size:52px;line-height:58px;letter-spacing:-1px}
+.cta{grid-template-columns:1fr auto;align-items:center;padding:64px;gap:48px}
+.cta h2{font-size:52px;line-height:58px;letter-spacing:-1px}
+.br h3{font-size:24px}
+}
+@media (min-width:1240px){
+.burger{display:none}
+.menu{display:flex;align-items:center;position:static;flex:1;border:0;box-shadow:none;padding:0;background:none;justify-content:flex-end;gap:8px}
+.nav{display:flex}
+.nav a{padding:12px 16px;min-height:0;font:500 15px/20px var(--fb);color:var(--text2);border-radius:6px}
+.nav a:hover{color:var(--accent)}
+.ctl{margin:0;padding:0;border:0;flex-wrap:nowrap}
+.hdr .wrap{gap:8px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.d-only{display:none}.c-only{display:inline-flex}.ctl .btn{min-height:40px;padding:8px 16px}
+@media (min-width:1240px){.d-only{display:inline-flex}.c-only{display:none}}
+</style>
+<noscript><style>.lang-root[hidden]{display:block!important;border-top:4px solid var(--border);margin-top:48px}.burger{display:none}.menu{display:block!important;position:static;box-shadow:none}.ctl{display:none}</style></noscript>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://silentquality.netlify.app/#organization",
+   "name": "SILENT QUALITY",
+   "alternateName": [
+    "Squet Tales"
+   ],
+   "url": "https://silentquality.netlify.app/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://silentquality.netlify.app/assets/img/logo-512.png",
+    "width": 512,
+    "height": 512
+   },
+   "image": "https://silentquality.netlify.app/assets/img/og-image.png",
+   "description": "SILENT QUALITY is a technology company that designs and builds software and digital solutions. From UI/UX design to complete digital systems, we make things that work well and feel good to use.",
+   "slogan": "Quality in every detail.",
+   "founder": {
+    "@type": "Person",
+    "name": "John Joseph"
+   },
+   "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "TZ"
+   },
+   "knowsAbout": [
+    "Software development",
+    "Video production",
+    "UI/UX design",
+    "Audio production and engineering"
+   ],
+   "knowsLanguage": [
+    "en",
+    "sw"
+   ],
+   "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer support",
+    "url": "https://silentquality.netlify.app/app/en/contact",
+    "availableLanguage": [
+     "English",
+     "Swahili"
+    ]
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://silentquality.netlify.app/#website",
+   "url": "https://silentquality.netlify.app/",
+   "name": "SILENT QUALITY",
+   "inLanguage": [
+    "en",
+    "sw"
+   ],
+   "publisher": {
+    "@id": "https://silentquality.netlify.app/#organization"
+   },
+   "potentialAction": {
+    "@type": "SearchAction",
+    "target": {
+     "@type": "EntryPoint",
+     "urlTemplate": "https://silentquality.netlify.app/app/en/search?q={search_term_string}"
+    },
+    "query-input": "required name=search_term_string"
+   }
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://silentquality.netlify.app/#webpage",
+   "url": "https://silentquality.netlify.app/",
+   "name": "SILENT QUALITY | Quality in every detail – Technology",
+   "description": "SILENT QUALITY is a Tanzanian technology company building software, video, UI/UX design and audio. Home of Tales Player, Silent Studio and Tales Studio.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://silentquality.netlify.app/#website"
+   },
+   "about": {
+    "@id": "https://silentquality.netlify.app/#organization"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://silentquality.netlify.app/assets/img/og-image.png"
+   },
+   "breadcrumb": {
+    "@id": "https://silentquality.netlify.app/#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://silentquality.netlify.app/#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://silentquality.netlify.app/"
+    }
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://silentquality.netlify.app/#tales-player",
+   "name": "Tales Player",
+   "description": "Tales Player was built around one simple idea: people should find the video and audio they enjoy in one place. You can play the files you already have through its local video and audio players, and you can also watch and listen to online content made and published by the Silent Studio team. It is also where advertisers' campaigns from Tales Studio appear, always under the policies and terms of Tales Player.",
+   "applicationCategory": "MultimediaApplication",
+   "url": "https://player.squet-tales.com",
+   "image": "https://silentquality.netlify.app/assets/img/tales-player.webp",
+   "featureList": [
+    "Local video and audio players for the files on your device",
+    "Online streaming of content published by Silent Studio",
+    "Advertising from Tales Studio, delivered under Tales Player policies and terms"
+   ],
+   "publisher": {
+    "@id": "https://silentquality.netlify.app/#organization"
+   },
+   "mainEntityOfPage": "https://silentquality.netlify.app/app/en/products/tales-player"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://silentquality.netlify.app/#tales-studio",
+   "name": "Tales Studio",
+   "description": "Tales Studio is the platform for advertisers. It lets them set up their own custom ads, which are then delivered inside Tales Player according to the player's policies and terms. These are paid placements: an advertiser pays for an ad to be shown.",
+   "applicationCategory": "BusinessApplication",
+   "url": "https://silentquality.netlify.app/app/en/products/tales-studio",
+   "image": "https://silentquality.netlify.app/assets/img/tales-studio.webp",
+   "featureList": [
+    "Custom ads set up by the advertiser",
+    "Delivered directly inside Tales Player",
+    "Bound by Tales Player policies and terms",
+    "Paid placements: ads are paid for in order to be shown"
+   ],
+   "publisher": {
+    "@id": "https://silentquality.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "Service",
+   "@id": "https://silentquality.netlify.app/#silent-studio",
+   "name": "Silent Studio",
+   "description": "Silent Studio is the creative team inside SILENT QUALITY. It produces the digital video and audio content that is published on Tales Player, and it handles UI/UX, visual design and graphics across the ecosystem. It takes on client work only occasionally, because most of its energy goes into our own products. Without it, Tales Player would have a lot of room and very little to play.",
+   "serviceType": [
+    "Digital video production",
+    "Audio production and engineering",
+    "UI/UX, visual design and graphics",
+    "Occasional projects for outside clients"
+   ],
+   "url": "https://silentquality.netlify.app/app/en/products/silent-studio",
+   "image": "https://silentquality.netlify.app/assets/img/silent-studio.webp",
+   "provider": {
+    "@id": "https://silentquality.netlify.app/#organization"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://silentquality.netlify.app/#faq",
+   "inLanguage": "en",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is SILENT QUALITY?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SILENT QUALITY is a technology company that designs and builds software and digital solutions. From UI/UX design to complete digital systems, we make things that work well and feel good to use."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Tales Player?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An entertainment system that plays the video and audio on your device and streams online content published by Silent Studio."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Silent Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Our creative studio: digital video, audio production, UI/UX and visual design, and graphics."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is Tales Studio?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A digital system for advertisers to place custom ads that are delivered inside Tales Player."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why did Squet Tales become SILENT QUALITY?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From the beginning of December 2026, the company formerly known as Squet Tales (silent quality under extreme talent) is called SILENT QUALITY. The change was made by our founder and owner, John Joseph, to make our services easier to find and to remove the confusion of brand information. If you see the name Squet Tales anywhere, it is still us."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can SILENT QUALITY do?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Software, video, design and audio: four things we do in-house, and they work best together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who founded SILENT QUALITY?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "SILENT QUALITY was founded and is owned by John Joseph."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="sq-mark" viewBox="281.9 296 722.2 410.6"><path fill="currentColor" fill-rule="evenodd" d="M642.6 704.3C643 702.8 649.5 678.5 657.2 650.5C664.8 622.5 673.6 590.3 676.6 579C682 558.9 688.2 536.1 694.1 514.9C695.7 509.1 697 504 697 503.7C697 503.3 675.6 503 649.4 503L601.7 503L594.6 497.3C590.7 494.2 577.8 483.7 566 474C554.2 464.3 541.8 454.2 538.4 451.4C535.1 448.7 526.8 442 520.1 436.5L507.8 426.5L678 426.2L848.1 426L880.8 394.8C898.8 377.7 913.6 363.4 913.7 363.1C913.9 362.8 907.7 358 900 352.5C892.4 347 886.1 342.3 886.1 342C886 341.6 887.7 340.8 889.8 340.1C891.8 339.3 899.8 336.3 907.5 333.3C915.2 330.3 926 326.1 931.5 323.9C937 321.8 955.4 314.6 972.4 308C989.3 301.4 1003.6 296 1004 296C1004.5 296 1002.2 303.8 999 313.2C985.6 352.9 961 424.4 960.6 424.7C960.4 425 957.5 420.3 954.2 414.3C950.9 408.4 946.3 400.2 944 396.1L939.8 388.7L916.3 412.1C903.4 425 878.2 450.7 860.2 469.2L827.6 503L799.9 503L772.2 503L771.1 506.2C770.6 508 765.8 525 760.5 544C736.5 630.1 734.9 634.9 723.3 651.2C708.5 672.3 683.6 691.1 656.5 701.8C641.4 707.8 641.8 707.7 642.6 704.3ZM341.2 705L281.9 704.5L296.7 690C316.7 670.3 362.5 626.2 367.7 621.6L372 617.8L454.2 618.1C545 618.4 542.2 618.6 560 612C580.5 604.5 589.6 598.1 635.3 560C653.9 544.5 669.3 532 669.6 532.3C669.8 532.5 667.8 540.1 665.1 549.1C645.4 614.3 641.3 627.3 638.8 633.5C623.2 671.3 596.9 693.7 556.3 703.7C548.7 705.5 460 706.1 341.2 705ZM463.1 689.6C478.8 686.2 495.4 676.6 529.5 651.1C542.7 641.2 567.6 621 566.6 621C566.4 621 564.1 621.9 561.6 623C553.3 626.5 538.8 629.9 525.6 631.5C514.6 632.8 502 632.9 444.9 632.3L377.1 631.7L353.8 654.1C341 666.4 327.1 679.8 323 683.7L315.5 691L386 691C442.4 691 457.8 690.7 463.1 689.6ZM497.8 602.9C514.2 595.6 521.2 584.6 516.4 573.2C513.1 565.1 503.6 557.8 470.9 538C435.6 516.6 425.3 508.6 414.5 493.8C390.9 461.9 390.4 416.5 413.2 381.3C429 357 454.3 338.5 485.9 328C508.2 320.6 500.6 320.9 660.2 321.2L802.8 321.5L761.2 364.2L719.5 407L620 407C526.5 407 519.9 407.1 511.4 408.9C491.3 413 482.2 421.1 483.2 433.6C484.1 444.6 489.1 448.9 531.5 475C588.7 510.2 599.7 519.5 604.5 536.4C606.8 544.2 605.9 551.5 601.8 560C597.6 568.8 582.5 583.7 571.7 589.9C550.4 601.9 538.1 605 511.5 604.9L493.5 604.9L497.8 602.9Z"/></symbol>
+<symbol id="sq-emblem" viewBox="76.9 70.8 1101 1101"><g fill="currentColor" fill-rule="evenodd"><path d="M593 1168.9C553.1 1165.7 509.7 1157.4 471.9 1145.6C365 1112.4 262.2 1040.2 195.4 951.5C135.2 871.6 99.7 781.4 88.3 680C86.1 660.4 85.8 594 87.8 576C102.8 441 156.6 325.4 247.2 233.2C339.2 139.6 454.4 85.8 588.5 73.9C604.8 72.5 653.2 72.5 670.5 73.9C832.2 87.5 971.3 167.2 1065.2 300C1119.7 377.2 1154.2 467.5 1165 561.4C1172.7 628 1167.5 700.5 1150.4 764.9C1130.8 838.8 1094.7 910.8 1047.4 970.2C955.5 1085.6 822.8 1156.7 677.5 1168.5C657.4 1170.1 611.2 1170.3 593 1168.9ZM674.5 1142.9C827.5 1130.9 965.9 1049.1 1052.7 919.5C1142.1 786 1166.3 621.7 1119.4 468C1071.6 311.7 954.4 185.3 806 130.2C708.8 94.2 604 88.8 501.5 114.6C391.2 142.4 288.9 211.3 219 305C163.9 378.8 129.1 465.1 116 559.6C110.3 601.8 110.4 651.2 116.6 695.8C128 778.7 159.7 857.4 209.2 925.7C281.7 1025.5 392.4 1100.2 511.3 1129.5C547.2 1138.3 575.9 1142.4 615.5 1144.4C626 1144.9 659.8 1144.1 674.5 1142.9Z"/><path d="M438 891.5L434.6 888L422.8 888C402.9 888 400.6 886.1 400.2 869.1C399.9 858.3 400 857.3 402.2 854C405.6 849 409.2 848.1 426.3 848.1C449.9 848 452.3 849.9 451.8 869.3C451.5 880.7 451.4 881.3 448.9 883.5L446.2 885.7L450.8 890.4L455.5 895L448.4 895C441.7 895 441.2 894.8 438 891.5ZM489 886.2C483 883 482 879.6 482 862.8L482 848L487.5 848L493 848L493 861.8C493 879.3 492.8 879 506.1 879C519.7 879 519.4 879.4 519.8 862L520.2 847.9L525.3 848.2L530.5 848.5L530.8 862C531.3 885.6 529.1 887.9 506 888C494.8 888 491.9 887.7 489 886.2ZM558.8 880.8C560.9 876.8 565.8 867.8 569.5 860.8L576.3 848L582.9 848L589.5 848L599.8 868L610.1 888L604.1 888L598 888L596 884L594 880L582.5 880L571 880L569 884L567 888L560.9 888L554.8 888L558.8 880.8ZM636 867.9L636 847.9L641.2 848.2L646.5 848.5L646.8 863.8L647.1 879L660.5 879L674 879L674 883.5L674 888L655 888L636 888L636 867.9ZM702 867.9L702 847.9L707.2 848.2L712.5 848.5L712.7 862C712.8 869.4 712.6 878.3 712.3 881.8L711.8 888L706.9 888L702 888L702 867.9ZM757.9 887.2C757.9 886.8 757.7 880 757.7 872L757.5 857.5L748.8 857.2L740 856.9L740 852.5L740 848L763 848L786 848L786 852.5L786 856.9L777.2 857.2L768.5 857.5L768.2 872.8L767.9 888L763 888C760.2 888 758 887.7 757.9 887.2ZM830 880.7L830 873.4L819 860.7L807.9 848L814.7 848.1L821.5 848.1L828.3 856L835.1 863.9L842.2 856L849.2 848L855.7 848L862.2 848L855.4 855.8C851.6 860 846.6 865.6 844.3 868.2C840 872.9 840 873 840 880.5L840 888L835 888L830 888L830 880.7ZM422 875.5L418.6 872L425.5 872C431.9 872 432.7 872.2 435.6 875.1C440.1 879.5 441 878.3 441 868C441 857 441.1 857 426 857C410.9 857 411 857 411 868C411 878.4 411.4 878.9 419.9 879L425.4 879L422 875.5ZM368.5 872.3C362 871.8 280.1 869 266.8 868.9L254.5 868.7L270 868C278.5 867.5 305.3 866.7 329.5 866C353.7 865.3 373.9 864.7 374.5 864.6C375.1 864.6 375.5 866.3 375.5 868.5C375.5 872.8 375.4 872.9 368.5 872.3ZM881.7 872.3C881.3 872 881 870.2 881 868.3L881 865L890.2 865C895.3 865 910.8 865.4 924.5 866C938.2 866.5 961.4 867.2 976 867.7L1002.5 868.5L979.5 869.1C938.2 870.3 892.6 872 887.4 872.5C884.6 872.8 882 872.7 881.7 872.3ZM589.8 871.2C588.1 866.8 583.4 857 583 857C582.7 857 580.8 860.4 578.7 864.5L575 872L582.6 872C586.8 872 590 871.6 589.8 871.2ZM289 819.8C289.1 817.3 292.8 810.5 295.4 808L298.2 805.5L329.7 805C359.4 804.5 361.2 804.4 362.6 802.6C364.4 800.1 364.4 796.9 362.6 794.4C361.3 792.6 359.4 792.5 332.3 792L303.5 791.5L298.8 788.7C291.8 784.6 289 779.3 289 769.9C289 757.7 295.2 750.2 306.9 748C313.2 746.8 377.7 746.6 378.4 747.8C379.1 749 375.5 759 373.6 760.8C372.1 762.3 368.1 762.6 341.4 763L310.8 763.5L308.9 765.9C306.4 769 306.5 772.2 309.3 774.8C311.6 776.9 312.3 777 338.6 777L365.6 777L370.9 779.6C378.4 783.4 381.4 788.2 381.8 797.5C382.4 807.7 379 813.8 370.5 818.3C366.6 820.4 365.2 820.5 327.8 820.8C296.6 821 289 820.8 289 819.8ZM425.5 819.7C425.2 819.1 425.1 802.5 425.2 783L425.5 747.5L434.2 747.4L443 747.2L443 784.1L443 821L434.5 821C428.5 821 425.8 820.6 425.5 819.7ZM505.7 819.6C499.8 817.5 495.4 813.5 492.6 807.7L490 802.4L490.2 775L490.5 747.5L499 747.5L507.5 747.5L508 774C508.3 788.6 508.7 800.6 508.8 800.8C508.9 800.9 510.5 801.9 512.2 803C515.3 804.9 517.4 805 547.2 805C564.7 805 579 805.2 579 805.4C579 805.6 577.8 808.4 576.4 811.6C571.8 821.8 574.9 821 540.1 821C517.2 820.9 508.6 820.6 505.7 819.6ZM624 813L624 805L667.6 805L711.3 805L710.6 809.6C710.3 812.2 710 815.8 710 817.6L710 821L667 821L624 821L624 813ZM757 784L757 747L766.5 747C777.8 747 773.7 743.8 803.1 775.4L823.5 797.2L823.8 772.7L824 748.1L829.3 747.5C832.2 747.1 835.9 747 837.5 747.2L840.5 747.5L840.8 784.2L841 821L831.3 821L821.5 820.9L798.6 796.7C786 783.4 775.3 772.4 774.8 772.2C774.4 772 774 782.9 774 796.4L774 821L765.5 821L757 821L757 784ZM917 792L917 763L900.5 763L883.9 763L884.2 755.2L884.5 747.5L925 747.2C947.3 747.1 966.4 747.2 967.5 747.4C969.3 747.9 969.5 748.6 969.2 755.4L968.8 763L952.2 763.2L935.5 763.5L935.2 792.2L935 821L926 821L917 821L917 792ZM624 784.5L624 777L662.2 777.2L700.3 777.5L703.2 784.4C704.7 788.2 706 791.5 706 791.7C706 791.8 687.5 792 665 792L624 792L624 784.5ZM624 755L624 747.1L667.3 747C691.1 747 710.9 747.2 711.2 747.5C711.5 747.9 710.6 751.5 709.1 755.6L706.5 763L665.2 763L624 763L624 755Z"/><path style="fill:var(--accent)" d="M642.6 704.3C643 702.8 649.5 678.5 657.2 650.5C664.8 622.5 673.6 590.3 676.6 579C682 558.9 688.2 536.1 694.1 514.9C695.7 509.1 697 504 697 503.7C697 503.3 675.6 503 649.4 503L601.7 503L594.6 497.3C590.7 494.2 577.8 483.7 566 474C554.2 464.3 541.8 454.2 538.4 451.4C535.1 448.7 526.8 442 520.1 436.5L507.8 426.5L678 426.2L848.1 426L880.8 394.8C898.8 377.7 913.6 363.4 913.7 363.1C913.9 362.8 907.7 358 900 352.5C892.4 347 886.1 342.3 886.1 342C886 341.6 887.7 340.8 889.8 340.1C891.8 339.3 899.8 336.3 907.5 333.3C915.2 330.3 926 326.1 931.5 323.9C937 321.8 955.4 314.6 972.4 308C989.3 301.4 1003.6 296 1004 296C1004.5 296 1002.2 303.8 999 313.2C985.6 352.9 961 424.4 960.6 424.7C960.4 425 957.5 420.3 954.2 414.3C950.9 408.4 946.3 400.2 944 396.1L939.8 388.7L916.3 412.1C903.4 425 878.2 450.7 860.2 469.2L827.6 503L799.9 503L772.2 503L771.1 506.2C770.6 508 765.8 525 760.5 544C736.5 630.1 734.9 634.9 723.3 651.2C708.5 672.3 683.6 691.1 656.5 701.8C641.4 707.8 641.8 707.7 642.6 704.3ZM341.2 705L281.9 704.5L296.7 690C316.7 670.3 362.5 626.2 367.7 621.6L372 617.8L454.2 618.1C545 618.4 542.2 618.6 560 612C580.5 604.5 589.6 598.1 635.3 560C653.9 544.5 669.3 532 669.6 532.3C669.8 532.5 667.8 540.1 665.1 549.1C645.4 614.3 641.3 627.3 638.8 633.5C623.2 671.3 596.9 693.7 556.3 703.7C548.7 705.5 460 706.1 341.2 705ZM463.1 689.6C478.8 686.2 495.4 676.6 529.5 651.1C542.7 641.2 567.6 621 566.6 621C566.4 621 564.1 621.9 561.6 623C553.3 626.5 538.8 629.9 525.6 631.5C514.6 632.8 502 632.9 444.9 632.3L377.1 631.7L353.8 654.1C341 666.4 327.1 679.8 323 683.7L315.5 691L386 691C442.4 691 457.8 690.7 463.1 689.6ZM497.8 602.9C514.2 595.6 521.2 584.6 516.4 573.2C513.1 565.1 503.6 557.8 470.9 538C435.6 516.6 425.3 508.6 414.5 493.8C390.9 461.9 390.4 416.5 413.2 381.3C429 357 454.3 338.5 485.9 328C508.2 320.6 500.6 320.9 660.2 321.2L802.8 321.5L761.2 364.2L719.5 407L620 407C526.5 407 519.9 407.1 511.4 408.9C491.3 413 482.2 421.1 483.2 433.6C484.1 444.6 489.1 448.9 531.5 475C588.7 510.2 599.7 519.5 604.5 536.4C606.8 544.2 605.9 551.5 601.8 560C597.6 568.8 582.5 583.7 571.7 589.9C550.4 601.9 538.1 605 511.5 604.9L493.5 604.9L497.8 602.9Z"/></g></symbol>
+<radialGradient id="g-halo"><stop offset="0" stop-color="#6EA8FE" stop-opacity=".38"/><stop offset="1" stop-color="#6EA8FE" stop-opacity="0"/></radialGradient>
+<linearGradient id="g-card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#263449"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<linearGradient id="g-face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EA8FE" stop-opacity=".30"/><stop offset="1" stop-color="#2864B5" stop-opacity=".10"/></linearGradient>
+<linearGradient id="g-topf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BED6F9" stop-opacity=".85"/><stop offset="1" stop-color="#6EA8FE" stop-opacity=".35"/></linearGradient>
+<filter id="f-b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="5"/></filter></defs></svg>
+<div class="lang-root" id="lang-en" lang="en">
+<a class="skip" href="#main-en">Skip to content</a>
+<header class="hdr"><div class="wrap">
+<a class="logo" href="/" aria-label="SILENT QUALITY – Home"><svg width="49" height="28" viewBox="0 0 722 411" aria-hidden="true" focusable="false"><use href="#sq-mark" width="722" height="411" style="color:var(--accent)"/></svg><span>SILENT QUALITY</span></a><span class="sp"></span>
+<a class="ib c-only" href="/app/en/search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg></a>
+<button type="button" class="ib burger" aria-expanded="false" aria-label="Open menu" data-o="Open menu" data-c="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="menu"><nav class="nav" aria-label="Main navigation"><a href="/app/en/products">Products</a><a href="/app/en/about">About</a><a href="/app/en/capabilities">Capabilities</a><a href="/app/en/insights">Insights</a><a href="/app/en/contact">Contact</a></nav>
+<div class="ctl"><a class="ib d-only" href="/app/en/search" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg></a>
+<div class="seg" role="group" aria-label="Language"><button type="button" data-lg="en" lang="en" aria-label="English" aria-pressed="true">EN</button><button type="button" data-lg="sw" lang="sw" aria-label="Kiswahili" aria-pressed="false">SW</button></div>
+<div class="seg" role="group" aria-label="Theme"><button type="button" data-th="light" aria-label="Light" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button><button type="button" data-th="system" aria-label="System" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button><button type="button" data-th="dark" aria-label="Dark" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
+<a class="btn" href="/app/en">Launch app</a></div></div></div></header>
+<main id="main-en">
+<section class="hero" aria-labelledby="h1-en"><div class="wrap"><div>
+<p class="kick">Technology and digital innovation</p><h1 id="h1-en">Quality in every detail.</h1><p>SILENT QUALITY is a technology company that designs and builds software and digital solutions. From UI/UX design to complete digital systems, we make things that work well and feel good to use.</p>
+<div class="btns"><a class="btn" href="/app/en/products">Explore products</a><a class="btn s" href="/app/en/contact">Contact us</a></div></div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 982 700" width="982" height="700" role="presentation" focusable="false">
+<ellipse cx="500" cy="340" rx="430" ry="320" fill="url(#g-halo)"/>
+<ellipse cx="480" cy="200" rx="455" ry="105" transform="rotate(-3 480 200)" fill="none" stroke="#3D75CA" stroke-opacity=".7" stroke-width="2"/>
+<ellipse cx="470" cy="545" rx="440" ry="112" transform="rotate(2 470 545)" fill="none" stroke="#3D75CA" stroke-opacity=".6" stroke-width="2"/>
+<circle cx="30" cy="196" r="6" fill="#AFCFFE"/><circle cx="936" cy="208" r="6" fill="#AFCFFE"/><circle cx="52" cy="512" r="5" fill="#AFCFFE"/><circle cx="905" cy="520" r="5" fill="#AFCFFE"/>
+<polygon points="178,548 540,606 540,648 178,590" fill="#0D1116"/><polygon points="540,606 812,546 812,588 540,648" fill="#111A27"/><polygon points="178,548 540,606 812,546 495,478" fill="#161C28"/><polyline points="178,548 540,606 812,546" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="178,548 540,606 812,546" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<polygon points="243,492 500,553 500,583 243,522" fill="#0D1116"/><polygon points="500,553 752,497 752,527 500,583" fill="#111A27"/><polygon points="243,492 500,553 752,497 500,432" fill="#161C28"/><polyline points="243,492 500,553 752,497" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="243,492 500,553 752,497" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<polygon points="343,398 520,458 520,492 343,432" fill="#0D1116"/><polygon points="520,458 700,402 700,436 520,492" fill="#111A27"/><polygon points="343,398 520,458 700,402 522,345" fill="#161C28"/><polyline points="343,398 520,458 700,402" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="343,398 520,458 700,402" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<ellipse cx="505" cy="420" rx="190" ry="44" fill="url(#g-halo)"/>
+<g class="fl">
+<polygon points="376,194 495,159 636,184 569,218" fill="url(#g-topf)" stroke="#AFCFFE" stroke-opacity=".8"/>
+<polygon points="376,194 569,218 569,407 376,375" fill="url(#g-face)" stroke="#AFCFFE" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="569,218 636,184 640,375 569,407" fill="url(#g-face)" fill-opacity=".7" stroke="#AFCFFE" stroke-opacity=".6"/>
+<g transform="translate(415 268) skewY(7)" style="color:#6EA8FE"><use href="#sq-mark" width="114" height="65"/></g>
+</g>
+<g transform="translate(76 40) skewY(6)"><rect width="269" height="192" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<text class="td" x="24" y="42" font-size="15" fill="#AEBBCD">Tales Player</text>
+<text class="td" x="24" y="94" font-size="36" font-weight="700" fill="#F1F5F9">Media</text>
+<circle cx="29" cy="125" r="5" fill="#4ADE80"/><text x="42" y="131" font-size="15" fill="#4ADE80">Online</text>
+<rect x="24" y="152" width="221" height="8" rx="4" fill="#263449"/><rect x="24" y="152" width="164" height="8" rx="4" fill="#6EA8FE"/></g>
+<g transform="translate(665 60) skewY(8)"><rect width="235" height="170" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<text class="td" x="22" y="34" font-size="15" fill="#AEBBCD">Ecosystem</text><circle cx="30" cy="61" r="4" fill="#6EA8FE"/><text x="44" y="66" font-size="16" fill="#F1F5F9">Tales Player</text><circle cx="30" cy="89" r="4" fill="#6EA8FE"/><text x="44" y="94" font-size="16" fill="#F1F5F9">Tales Studio</text><circle cx="30" cy="117" r="4" fill="#6EA8FE"/><text x="44" y="122" font-size="16" fill="#F1F5F9">Silent Studio</text><circle cx="30" cy="145" r="4" fill="#6EA8FE"/><text x="44" y="150" font-size="16" fill="#F1F5F9">UI/UX Design</text></g>
+<g transform="translate(108 318) skewY(7)"><rect width="239" height="177" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/><rect x="26" y="110" width="20" height="40" rx="4" fill="#6EA8FE" fill-opacity="0.5"/><rect x="60" y="84" width="20" height="66" rx="4" fill="#6EA8FE" fill-opacity="0.6"/><rect x="94" y="98" width="20" height="52" rx="4" fill="#6EA8FE" fill-opacity="0.55"/><rect x="128" y="52" width="20" height="98" rx="4" fill="#6EA8FE" fill-opacity="0.75"/><rect x="162" y="66" width="20" height="84" rx="4" fill="#6EA8FE" fill-opacity="0.7"/><rect x="196" y="32" width="20" height="118" rx="4" fill="#6EA8FE" fill-opacity="0.95"/><line x1="26" y1="152" x2="213" y2="152" stroke="#64748B"/></g>
+<g transform="translate(740 290) skewY(7)"><rect width="206" height="215" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<circle cx="103" cy="86" r="42" fill="none" stroke="#4ADE80" stroke-width="5"/><polyline points="82,88 98,104 126,70" fill="none" stroke="#4ADE80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="156" width="146" height="8" rx="4" fill="#263449"/><rect x="30" y="178" width="98" height="8" rx="4" fill="#263449"/></g>
+</svg></div></div></section>
+<section class="sec" id="about-en" aria-labelledby="intro-en"><div class="wrap"><div class="row i">
+<div><p class="kick">Who we are</p><h2 id="intro-en">We design and build digital things people actually use.</h2></div>
+<div><p class="bq">SILENT QUALITY is a technology company working in creative design and the making of digital software and solutions. We are strong in UI and UX design and in building digital systems, and we do not stop at code: we also produce video, audio and graphics for our own products. So we know what it takes to get from a first idea to a person tapping a button.</p><a class="btn s" style="margin-top:24px" href="/app/en/about">Learn about us</a></div></div></div></section>
+<section class="sec alt" aria-labelledby="abt-en"><div class="wrap"><h2 id="abt-en">About SILENT QUALITY</h2><div class="cols" style="margin-top:48px">
+<div><h3>Our story</h3><p>Until the end of November 2026 we were called Squet Tales, short for &quot;silent quality under extreme talent&quot;. From the start of December 2026 we are SILENT QUALITY. The change was made by our founder and owner, John Joseph, for a plain reason: someone looking for our services should find us without wondering which name is the real one. The name is shorter, the work carries on.</p></div>
+<div><h3>What we do</h3><p>We build software and digital solutions, and we run a small ecosystem of our own. Tales Player plays and streams video and audio. Silent Studio makes the content and the design. Tales Studio lets advertisers reach the people using Tales Player. Each one makes the others stronger.</p></div>
+<div><h3>Founder</h3><p>SILENT QUALITY was founded and is owned by John Joseph.</p></div></div></div></section>
+<section class="sec" id="products-en" aria-labelledby="prod-en"><div class="wrap"><div class="hd"><div><p class="kick">Products</p><h2 id="prod-en">Our products</h2><p class="lead">Three names, one ecosystem: a player to watch and listen, a studio that makes the content, and a platform for advertisers.</p></div>
+<a class="btn s" style="margin-top:24px" href="/app/en/products">View all products</a></div><div class="grid"><article class="card"><div class="im" style="background:#01010C"><img src="/assets/img/tales-player.webp" width="156" height="156" loading="lazy" decoding="async" alt="Tales Player – Where content and ads reach the audience"></div>
+<div class="bd"><h3><a href="/app/en/products/tales-player">Tales Player</a></h3><p>An entertainment system that plays the video and audio on your device and streams online content published by Silent Studio.</p><a class="vm" href="https://player.squet-tales.com" target="_blank" rel="noopener" aria-label="View more: Tales Player">View more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><div class="im" style="background:#0B1220"><img src="/assets/img/silent-studio.webp" width="156" height="121" loading="lazy" decoding="async" alt="Silent Studio – Produces the video, audio and visuals"></div>
+<div class="bd"><h3><a href="/app/en/products/silent-studio">Silent Studio</a></h3><p>Our creative studio: digital video, audio production, UI/UX and visual design, and graphics.</p></div></article><article class="card"><div class="im" style="background:#01061E"><img src="/assets/img/tales-studio.webp" width="156" height="156" loading="lazy" decoding="async" alt="Tales Studio – Lets advertisers pay to reach Tales Player users"></div>
+<div class="bd"><h3><a href="/app/en/products/tales-studio">Tales Studio</a></h3><p>A digital system for advertisers to place custom ads that are delivered inside Tales Player.</p></div></article></div></div></section>
+<section class="sec alt" aria-labelledby="eco-en"><div class="wrap"><div class="row p">
+<div><h2 id="eco-en">How it all fits together</h2><p class="lead">Our products do not stand alone. Silent Studio makes the video and audio. Tales Player brings it to people, online and on their own device. Tales Studio gives advertisers a paid way to appear inside Tales Player. SILENT QUALITY builds and connects all of it.</p></div>
+<div class="tree"><div class="root"><svg width="49" height="28" viewBox="0 0 722 411" aria-hidden="true" focusable="false"><use href="#sq-mark" width="722" height="411" style="color:var(--accent)"/></svg><span>SILENT QUALITY</span></div><div class="br"><span class="tile" style="background:#01010C"><img src="/assets/img/tales-player.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Tales Player</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Where content and ads reach the audience</p></div></div><div class="br"><span class="tile" style="background:#0B1220"><img src="/assets/img/silent-studio.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Silent Studio</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Produces the video, audio and visuals</p></div></div><div class="br"><span class="tile" style="background:#01061E"><img src="/assets/img/tales-studio.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Tales Studio</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Lets advertisers pay to reach Tales Player users</p></div></div></div></div></div></section>
+<section class="sec" id="capabilities-en" aria-labelledby="cap-en"><div class="wrap"><div class="row c">
+<div><p class="kick">Capabilities</p><h2 id="cap-en">What we can do</h2><p class="lead">Software, video, design and audio: four things we do in-house, and they work best together.</p></div>
+<ol class="num"><li><b>01</b><div><h3>Software development</h3><p>We are experienced in building software and digital solutions, and our own products are the proof: Tales Player, Tales Studio and the systems behind them. We use a range of technologies and pick what suits each project instead of tying ourselves to one.</p></div></li><li><b>02</b><div><h3>Video production</h3><p>Silent Studio has deep experience in video production. It is what fills Tales Player with content, and we put the same craft to work on client projects.</p></div></li><li><b>03</b><div><h3>UI/UX design</h3><p>We have the skill and experience to design digital products, and to make other multimedia work for our ecosystem or for clients&#x27; own use.</p></div></li><li><b>04</b><div><h3>Audio production and engineering</h3><p>Audio processing and production is part of our ecosystem too, from preparing sound to getting it ready to publish.</p></div></li><li><b>05</b><div><h3>Digital product development</h3><p>From a first idea to a product people use.</p></div></li><li><b>06</b><div><h3>Technology innovation</h3><p>Exploring new technology with a clear purpose.</p></div></li><li><b>07</b><div><h3>Creative technology</h3><p>Where design and engineering meet.</p></div></li><li><b>08</b><div><h3>Digital experiences</h3><p>Interfaces that feel simple, fast and considered.</p></div></li></ol></div></div></section>
+<section class="sec alt" aria-labelledby="why-en"><div class="wrap"><p class="kick">Our approach</p><h2 id="why-en">Why SILENT QUALITY</h2><div class="cols" style="margin-top:48px"><div><h3>Precision</h3><p>Details are decisions. We make them on purpose.</p></div><div><h3>Clarity</h3><p>Simple things are harder to build, and worth it.</p></div><div><h3>Trust</h3><p>We say what we do, and we do what we say.</p></div><div><h3>Ambition</h3><p>We aim to build things that last.</p></div></div></div></section>
+<section class="sec" aria-labelledby="inn-en"><div class="wrap"><p class="kick">Innovation and technology</p>
+<h2 class="big" id="inn-en">We choose technology for what it lets people do, not for how new it is.</h2><a class="btn s" style="margin-top:48px" href="/app/en/capabilities">See our capabilities</a></div></section>
+<section class="sec alt" id="insights-en" aria-labelledby="ins-en"><div class="wrap"><div class="hd"><div><p class="kick">Insights</p><h2 id="ins-en">Latest insights</h2><p class="lead">Short notes on how we think when we build, make and design.</p></div>
+<a class="btn s" style="margin-top:24px" href="/app/en/insights">All insights</a></div><div class="grid"><article class="card art-c"><p class="cat">Our ecosystem</p><h3><a href="/app/en/insights/how-our-ecosystem-fits-together">A player, a studio and an ad platform: how the pieces fit</a></h3><p>Why Tales Player, Silent Studio and Tales Studio are one system and not three separate products.</p></article><article class="card art-c"><p class="cat">How we work</p><h3><a href="/app/en/insights/why-we-make-more-than-software">Why we make more than software</a></h3><p>Software, video, audio and design under one roof, and what that changes.</p></article><article class="card art-c"><p class="cat">Brand</p><h3><a href="/app/en/insights/from-squet-tales-to-silent-quality">From Squet Tales to SILENT QUALITY</a></h3><p>The story behind our new name, in a few lines.</p></article></div></div></section>
+<section class="sec" aria-labelledby="ann-en"><div class="wrap"><h2 id="ann-en">Company announcements</h2><div style="margin-top:32px"><article class="ann"><h3><a href="/app/en/announcements">Squet Tales is now SILENT QUALITY</a></h3><time class="sm">December 2026</time><p>From the beginning of December 2026, the company formerly known as Squet Tales (silent quality under extreme talent) is called SILENT QUALITY. The change was made by our founder and owner, John Joseph, to make our services easier to find and to remove the confusion of brand information. If you see the name Squet Tales anywhere, it is still us.</p></article></div>
+<a class="btn s" style="margin-top:32px" href="/app/en/announcements">All announcements</a></div></section>
+<section class="sec alt" id="faq-en" aria-labelledby="faq-h-en"><div class="wrap"><h2 id="faq-h-en">Frequently asked questions</h2><p class="lead">Answers to common questions.</p><div class="faq"><details><summary><h3>What is SILENT QUALITY?</h3></summary><p>SILENT QUALITY is a technology company that designs and builds software and digital solutions. From UI/UX design to complete digital systems, we make things that work well and feel good to use.</p></details><details><summary><h3>What is Tales Player?</h3></summary><p>An entertainment system that plays the video and audio on your device and streams online content published by Silent Studio.</p></details><details><summary><h3>What is Silent Studio?</h3></summary><p>Our creative studio: digital video, audio production, UI/UX and visual design, and graphics.</p></details><details><summary><h3>What is Tales Studio?</h3></summary><p>A digital system for advertisers to place custom ads that are delivered inside Tales Player.</p></details><details><summary><h3>Why did Squet Tales become SILENT QUALITY?</h3></summary><p>From the beginning of December 2026, the company formerly known as Squet Tales (silent quality under extreme talent) is called SILENT QUALITY. The change was made by our founder and owner, John Joseph, to make our services easier to find and to remove the confusion of brand information. If you see the name Squet Tales anywhere, it is still us.</p></details><details><summary><h3>What can SILENT QUALITY do?</h3></summary><p>Software, video, design and audio: four things we do in-house, and they work best together.</p></details><details><summary><h3>Who founded SILENT QUALITY?</h3></summary><p>SILENT QUALITY was founded and is owned by John Joseph.</p></details></div></div></section>
+<section class="sec" id="contact-en" aria-labelledby="cta-en"><div class="wrap"><div class="cta"><div><h2 id="cta-en">Let&#x27;s talk.</h2><p>Have a software, video, audio or design project? Tell us what you want to make and we will start from there.</p></div>
+<a class="btn" href="/app/en/contact">Contact us</a></div></div></section>
+</main>
+<footer class="ft"><div class="wrap"><div class="grid"><div><svg class="em" viewBox="0 0 100 100" role="img" aria-label="SILENT QUALITY"><use href="#sq-emblem" width="100" height="100"/></svg></div>
+<nav aria-label="Company"><p class="fh">Company</p><ul><li><a href="/app/en/about">About</a></li><li><a href="/app/en/capabilities">Capabilities</a></li><li><a href="/app/en/insights">Insights</a></li><li><a href="/app/en/faq">Frequently asked questions</a></li><li><a href="/app/en/press">Press and media kit</a></li><li><a href="/app/en/security">Security</a></li><li><a href="/app/en/accessibility">Accessibility</a></li><li><a href="/app/en/announcements">Announcements</a></li><li><a href="/app/en/changelog">Product updates</a></li><li><a href="/app/en/contact">Contact</a></li></ul></nav>
+<nav aria-label="Legal"><p class="fh">Legal</p><ul><li><a href="/app/en/privacy">Privacy policy</a></li><li><a href="/app/en/terms">Terms of service</a></li><li><a href="/app/en/cookies">Cookie policy</a></li><li><a href="/app/en/licenses">Third-party licenses</a></li><li><a href="/app/en/copyright">Copyright</a></li><li><a href="/app/en/sitemap">Sitemap</a></li></ul></nav></div>
+<hr><p class="sm">© 2026 SILENT QUALITY. All rights reserved.</p></div></footer>
+</div>
+<div class="lang-root" id="lang-sw" lang="sw" hidden>
+<a class="skip" href="#main-sw">Ruka hadi maudhui</a>
+<header class="hdr"><div class="wrap">
+<a class="logo" href="/sw/" aria-label="SILENT QUALITY – Mwanzo"><svg width="49" height="28" viewBox="0 0 722 411" aria-hidden="true" focusable="false"><use href="#sq-mark" width="722" height="411" style="color:var(--accent)"/></svg><span>SILENT QUALITY</span></a><span class="sp"></span>
+<a class="ib c-only" href="/app/sw/search" aria-label="Tafuta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg></a>
+<button type="button" class="ib burger" aria-expanded="false" aria-label="Fungua menyu" data-o="Fungua menyu" data-c="Funga menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+<div class="menu"><nav class="nav" aria-label="Urambazaji mkuu"><a href="/app/sw/products">Bidhaa</a><a href="/app/sw/about">Kuhusu Sisi</a><a href="/app/sw/capabilities">Uwezo Wetu</a><a href="/app/sw/insights">Maarifa</a><a href="/app/sw/contact">Wasiliana Nasi</a></nav>
+<div class="ctl"><a class="ib d-only" href="/app/sw/search" aria-label="Tafuta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/></svg></a>
+<div class="seg" role="group" aria-label="Lugha"><button type="button" data-lg="en" lang="en" aria-label="English" aria-pressed="false">EN</button><button type="button" data-lg="sw" lang="sw" aria-label="Kiswahili" aria-pressed="true">SW</button></div>
+<div class="seg" role="group" aria-label="Mandhari"><button type="button" data-th="light" aria-label="Mwanga" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg></button><button type="button" data-th="system" aria-label="Mfumo" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button><button type="button" data-th="dark" aria-label="Giza" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
+<a class="btn" href="/app/sw">Fungua programu</a></div></div></div></header>
+<main id="main-sw">
+<section class="hero" aria-labelledby="h1-sw"><div class="wrap"><div>
+<p class="kick">Teknolojia na ubunifu wa kidijitali</p><h1 id="h1-sw">Ubora katika kila undani.</h1><p>Silent Quality ni kampuni ya teknolojia inayobuni na kutengeneza programu na suluhisho za kidijitali. Kuanzia usanifu wa UI/UX hadi mifumo kamili, tunajenga vitu vinavyofanya kazi vizuri na vinavyopendeza kuvitumia.</p>
+<div class="btns"><a class="btn" href="/app/sw/products">Tazama bidhaa</a><a class="btn s" href="/app/sw/contact">Wasiliana nasi</a></div></div>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 982 700" width="982" height="700" role="presentation" focusable="false">
+<ellipse cx="500" cy="340" rx="430" ry="320" fill="url(#g-halo)"/>
+<ellipse cx="480" cy="200" rx="455" ry="105" transform="rotate(-3 480 200)" fill="none" stroke="#3D75CA" stroke-opacity=".7" stroke-width="2"/>
+<ellipse cx="470" cy="545" rx="440" ry="112" transform="rotate(2 470 545)" fill="none" stroke="#3D75CA" stroke-opacity=".6" stroke-width="2"/>
+<circle cx="30" cy="196" r="6" fill="#AFCFFE"/><circle cx="936" cy="208" r="6" fill="#AFCFFE"/><circle cx="52" cy="512" r="5" fill="#AFCFFE"/><circle cx="905" cy="520" r="5" fill="#AFCFFE"/>
+<polygon points="178,548 540,606 540,648 178,590" fill="#0D1116"/><polygon points="540,606 812,546 812,588 540,648" fill="#111A27"/><polygon points="178,548 540,606 812,546 495,478" fill="#161C28"/><polyline points="178,548 540,606 812,546" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="178,548 540,606 812,546" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<polygon points="243,492 500,553 500,583 243,522" fill="#0D1116"/><polygon points="500,553 752,497 752,527 500,583" fill="#111A27"/><polygon points="243,492 500,553 752,497 500,432" fill="#161C28"/><polyline points="243,492 500,553 752,497" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="243,492 500,553 752,497" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<polygon points="343,398 520,458 520,492 343,432" fill="#0D1116"/><polygon points="520,458 700,402 700,436 520,492" fill="#111A27"/><polygon points="343,398 520,458 700,402 522,345" fill="#161C28"/><polyline points="343,398 520,458 700,402" fill="none" stroke="#649CF0" stroke-width="5" stroke-opacity=".5" filter="url(#f-b)"/><polyline points="343,398 520,458 700,402" fill="none" stroke="#7FB0FF" stroke-width="2" stroke-opacity=".9"/>
+<ellipse cx="505" cy="420" rx="190" ry="44" fill="url(#g-halo)"/>
+<g class="fl">
+<polygon points="376,194 495,159 636,184 569,218" fill="url(#g-topf)" stroke="#AFCFFE" stroke-opacity=".8"/>
+<polygon points="376,194 569,218 569,407 376,375" fill="url(#g-face)" stroke="#AFCFFE" stroke-opacity=".8" stroke-width="1.5"/>
+<polygon points="569,218 636,184 640,375 569,407" fill="url(#g-face)" fill-opacity=".7" stroke="#AFCFFE" stroke-opacity=".6"/>
+<g transform="translate(415 268) skewY(7)" style="color:#6EA8FE"><use href="#sq-mark" width="114" height="65"/></g>
+</g>
+<g transform="translate(76 40) skewY(6)"><rect width="269" height="192" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<text class="td" x="24" y="42" font-size="15" fill="#AEBBCD">Tales Player</text>
+<text class="td" x="24" y="94" font-size="36" font-weight="700" fill="#F1F5F9">Media</text>
+<circle cx="29" cy="125" r="5" fill="#4ADE80"/><text x="42" y="131" font-size="15" fill="#4ADE80">Mtandao</text>
+<rect x="24" y="152" width="221" height="8" rx="4" fill="#263449"/><rect x="24" y="152" width="164" height="8" rx="4" fill="#6EA8FE"/></g>
+<g transform="translate(665 60) skewY(8)"><rect width="235" height="170" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<text class="td" x="22" y="34" font-size="15" fill="#AEBBCD">Mfumo wetu</text><circle cx="30" cy="61" r="4" fill="#6EA8FE"/><text x="44" y="66" font-size="16" fill="#F1F5F9">Tales Player</text><circle cx="30" cy="89" r="4" fill="#6EA8FE"/><text x="44" y="94" font-size="16" fill="#F1F5F9">Tales Studio</text><circle cx="30" cy="117" r="4" fill="#6EA8FE"/><text x="44" y="122" font-size="16" fill="#F1F5F9">Silent Studio</text><circle cx="30" cy="145" r="4" fill="#6EA8FE"/><text x="44" y="150" font-size="16" fill="#F1F5F9">UI/UX Design</text></g>
+<g transform="translate(108 318) skewY(7)"><rect width="239" height="177" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/><rect x="26" y="110" width="20" height="40" rx="4" fill="#6EA8FE" fill-opacity="0.5"/><rect x="60" y="84" width="20" height="66" rx="4" fill="#6EA8FE" fill-opacity="0.6"/><rect x="94" y="98" width="20" height="52" rx="4" fill="#6EA8FE" fill-opacity="0.55"/><rect x="128" y="52" width="20" height="98" rx="4" fill="#6EA8FE" fill-opacity="0.75"/><rect x="162" y="66" width="20" height="84" rx="4" fill="#6EA8FE" fill-opacity="0.7"/><rect x="196" y="32" width="20" height="118" rx="4" fill="#6EA8FE" fill-opacity="0.95"/><line x1="26" y1="152" x2="213" y2="152" stroke="#64748B"/></g>
+<g transform="translate(740 290) skewY(7)"><rect width="206" height="215" rx="14" fill="url(#g-card)" stroke="#94A3B8" stroke-opacity=".5"/>
+<circle cx="103" cy="86" r="42" fill="none" stroke="#4ADE80" stroke-width="5"/><polyline points="82,88 98,104 126,70" fill="none" stroke="#4ADE80" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30" y="156" width="146" height="8" rx="4" fill="#263449"/><rect x="30" y="178" width="98" height="8" rx="4" fill="#263449"/></g>
+</svg></div></div></section>
+<section class="sec" id="about-sw" aria-labelledby="intro-sw"><div class="wrap"><div class="row i">
+<div><p class="kick">Sisi ni nani</p><h2 id="intro-sw">Tunabuni na kujenga vitu vya kidijitali vinavyotumika kweli.</h2></div>
+<div><p class="bq">Silent Quality ni kampuni ya teknolojia inayojihusisha na ubunifu na utengenezaji wa programu na suluhisho za kidijitali. Tuna uwezo mkubwa katika usanifu wa UI na UX na katika kujenga mifumo ya kidijitali, na hatuishii kwenye msimbo: tunatengeneza pia video, sauti na michoro kwa ajili ya bidhaa zetu wenyewe. Kwa hiyo tunajua kinachohitajika kutoka wazo la kwanza hadi mtu anayebonyeza kitufe.</p><a class="btn s" style="margin-top:24px" href="/app/sw/about">Jifunze kuhusu sisi</a></div></div></div></section>
+<section class="sec alt" aria-labelledby="abt-sw"><div class="wrap"><h2 id="abt-sw">Kuhusu SILENT QUALITY</h2><div class="cols" style="margin-top:48px">
+<div><h3>Hadithi yetu</h3><p>Hadi mwishoni mwa Novemba 2026 tulikuwa tukiitwa Squet Tales, kifupi cha &quot;silent quality under extreme talent&quot;. Kuanzia mwanzoni mwa Desemba 2026 tunaitwa SILENT QUALITY. Mabadiliko haya yamefanywa na mwanzilishi na mmiliki wetu, John Joseph, kwa sababu rahisi: mtu anayetafuta huduma zetu atufikie bila kujiuliza ni jina lipi la kweli. Jina limekuwa fupi, kazi inaendelea.</p></div>
+<div><h3>Tunachofanya</h3><p>Tunajenga programu na suluhisho za kidijitali, na tunaendesha mfumo wetu mdogo. Tales Player inacheza na kutiririsha video na sauti. Silent Studio inatengeneza maudhui na usanifu. Tales Studio inawawezesha watangazaji kuwafikia watumiaji wa Tales Player. Kila moja inaimarisha nyingine.</p></div>
+<div><h3>Mwanzilishi</h3><p>SILENT QUALITY ilianzishwa na inamilikiwa na John Joseph.</p></div></div></div></section>
+<section class="sec" id="products-sw" aria-labelledby="prod-sw"><div class="wrap"><div class="hd"><div><p class="kick">Bidhaa</p><h2 id="prod-sw">Bidhaa zetu</h2><p class="lead">Majina matatu, mfumo mmoja: kicheza cha kutazama na kusikiliza, studio inayotengeneza maudhui, na jukwaa la watangazaji.</p></div>
+<a class="btn s" style="margin-top:24px" href="/app/sw/products">Tazama bidhaa zote</a></div><div class="grid"><article class="card"><div class="im" style="background:#01010C"><img src="/assets/img/tales-player.webp" width="156" height="156" loading="lazy" decoding="async" alt="Tales Player – Mahali maudhui na matangazo yanapomfikia mtumiaji"></div>
+<div class="bd"><h3><a href="/app/sw/products/tales-player">Tales Player</a></h3><p>Mfumo wa burudani wa kucheza video na sauti zilizo kwenye kifaa chako, na pia kutiririsha maudhui ya mtandaoni yanayochapishwa na Silent Studio.</p><a class="vm" href="https://player.squet-tales.com" target="_blank" rel="noopener" aria-label="Tazama zaidi: Tales Player">Tazama zaidi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false" width="22" height="22"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><div class="im" style="background:#0B1220"><img src="/assets/img/silent-studio.webp" width="156" height="121" loading="lazy" decoding="async" alt="Silent Studio – Inazalisha video, sauti na michoro"></div>
+<div class="bd"><h3><a href="/app/sw/products/silent-studio">Silent Studio</a></h3><p>Studio yetu ya ubunifu: video za kidijitali, utengenezaji wa sauti, UI/UX, usanifu wa muonekano na michoro.</p></div></article><article class="card"><div class="im" style="background:#01061E"><img src="/assets/img/tales-studio.webp" width="156" height="156" loading="lazy" decoding="async" alt="Tales Studio – Huwawezesha watangazaji kulipia na kuwafikia watumiaji wa Tales Player"></div>
+<div class="bd"><h3><a href="/app/sw/products/tales-studio">Tales Studio</a></h3><p>Mfumo wa kidijitali kwa watangazaji wa kuweka matangazo maalum yanayofikishwa ndani ya Tales Player.</p></div></article></div></div></section>
+<section class="sec alt" aria-labelledby="eco-sw"><div class="wrap"><div class="row p">
+<div><h2 id="eco-sw">Jinsi vinavyoshikana</h2><p class="lead">Bidhaa zetu hazisimami peke yake. Silent Studio inatengeneza video na sauti. Tales Player inazifikisha kwa watu, mtandaoni na kwenye kifaa chao. Tales Studio inawapa watangazaji njia ya kulipia na kuonekana ndani ya Tales Player. SILENT QUALITY inajenga na kuunganisha yote.</p></div>
+<div class="tree"><div class="root"><svg width="49" height="28" viewBox="0 0 722 411" aria-hidden="true" focusable="false"><use href="#sq-mark" width="722" height="411" style="color:var(--accent)"/></svg><span>SILENT QUALITY</span></div><div class="br"><span class="tile" style="background:#01010C"><img src="/assets/img/tales-player.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Tales Player</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Mahali maudhui na matangazo yanapomfikia mtumiaji</p></div></div><div class="br"><span class="tile" style="background:#0B1220"><img src="/assets/img/silent-studio.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Silent Studio</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Inazalisha video, sauti na michoro</p></div></div><div class="br"><span class="tile" style="background:#01061E"><img src="/assets/img/tales-studio.webp" width="44" height="44" loading="lazy" decoding="async" alt=""></span>
+<div><h3>Tales Studio</h3><p class="sm" style="font-size:inherit;line-height:inherit;color:var(--text2)">Huwawezesha watangazaji kulipia na kuwafikia watumiaji wa Tales Player</p></div></div></div></div></div></section>
+<section class="sec" id="capabilities-sw" aria-labelledby="cap-sw"><div class="wrap"><div class="row c">
+<div><p class="kick">Uwezo</p><h2 id="cap-sw">Tunachoweza kufanya</h2><p class="lead">Programu, video, usanifu na sauti: mambo manne tunayoyafanya ndani ya nyumba, na yanafanya kazi vizuri zaidi yakiwa pamoja.</p></div>
+<ol class="num"><li><b>01</b><div><h3>Utengenezaji wa programu</h3><p>Tumebobea katika kutengeneza programu na suluhisho za kidijitali, na bidhaa zetu wenyewe ndizo ushahidi: Tales Player, Tales Studio na mifumo inayoziendesha. Tunatumia teknolojia mbalimbali, tukichagua inayofaa kila mradi badala ya kujifunga kwenye moja.</p></div></li><li><b>02</b><div><h3>Utengenezaji wa video</h3><p>Chini ya Silent Studio kuna uzoefu mkubwa wa kutengeneza video. Ndiyo inayoijaza Tales Player maudhui, na ufundi huo huo tunautumia kwa miradi ya wateja.</p></div></li><li><b>03</b><div><h3>Usanifu wa UI/UX</h3><p>Tuna utaalamu na uzoefu wa kusanifu bidhaa za kidijitali, na pia kutengeneza kazi nyingine za multimedia kwa ajili ya mfumo wetu au matumizi binafsi ya wateja.</p></div></li><li><b>04</b><div><h3>Utengenezaji na uhandisi wa sauti</h3><p>Uchakataji na utengenezaji wa sauti ni sehemu ya mfumo wetu pia, kuanzia kuandaa sauti hadi kuifanya tayari kuchapishwa.</p></div></li><li><b>05</b><div><h3>Uundaji wa bidhaa za kidijitali</h3><p>Kuanzia wazo la kwanza hadi bidhaa wanayoitumia watu.</p></div></li><li><b>06</b><div><h3>Ubunifu wa teknolojia</h3><p>Kuchunguza teknolojia mpya kwa kusudi lililo wazi.</p></div></li><li><b>07</b><div><h3>Teknolojia ya ubunifu</h3><p>Mahali ambapo ubunifu na uhandisi hukutana.</p></div></li><li><b>08</b><div><h3>Uzoefu wa kidijitali</h3><p>Violesura vinavyohisi urahisi, kasi na umakini.</p></div></li></ol></div></div></section>
+<section class="sec alt" aria-labelledby="why-sw"><div class="wrap"><p class="kick">Mtazamo wetu</p><h2 id="why-sw">Kwa nini SILENT QUALITY</h2><div class="cols" style="margin-top:48px"><div><h3>Usahihi</h3><p>Undani ni maamuzi. Tunayafanya kwa makusudi.</p></div><div><h3>Uwazi</h3><p>Vitu rahisi ni vigumu zaidi kujenga, na vina thamani.</p></div><div><h3>Uaminifu</h3><p>Tunasema tunachofanya, na tunafanya tunachosema.</p></div><div><h3>Matarajio</h3><p>Tunalenga kujenga vitu vinavyodumu.</p></div></div></div></section>
+<section class="sec" aria-labelledby="inn-sw"><div class="wrap"><p class="kick">Ubunifu na teknolojia</p>
+<h2 class="big" id="inn-sw">Tunachagua teknolojia kwa kile inachowawezesha watu kufanya, si kwa upya wake.</h2><a class="btn s" style="margin-top:48px" href="/app/sw/capabilities">Tazama uwezo wetu</a></div></section>
+<section class="sec alt" id="insights-sw" aria-labelledby="ins-sw"><div class="wrap"><div class="hd"><div><p class="kick">Maarifa</p><h2 id="ins-sw">Maarifa ya hivi karibuni</h2><p class="lead">Maelezo mafupi kuhusu jinsi tunavyofikiri tunapojenga, kutengeneza na kubuni.</p></div>
+<a class="btn s" style="margin-top:24px" href="/app/sw/insights">Maarifa yote</a></div><div class="grid"><article class="card art-c"><p class="cat">Mfumo wetu</p><h3><a href="/app/sw/insights/how-our-ecosystem-fits-together">Kicheza, studio na jukwaa la matangazo: jinsi vipande vinavyoshikana</a></h3><p>Kwa nini Tales Player, Silent Studio na Tales Studio ni mfumo mmoja na si bidhaa tatu zinazojitegemea.</p></article><article class="card art-c"><p class="cat">Jinsi tunavyofanya kazi</p><h3><a href="/app/sw/insights/why-we-make-more-than-software">Kwa nini tunatengeneza zaidi ya programu</a></h3><p>Programu, video, sauti na usanifu chini ya paa moja, na kinachobadilika kwa sababu hiyo.</p></article><article class="card art-c"><p class="cat">Chapa</p><h3><a href="/app/sw/insights/from-squet-tales-to-silent-quality">Kutoka Squet Tales hadi SILENT QUALITY</a></h3><p>Hadithi ya jina letu jipya, kwa mistari michache.</p></article></div></div></section>
+<section class="sec" aria-labelledby="ann-sw"><div class="wrap"><h2 id="ann-sw">Matangazo ya kampuni</h2><div style="margin-top:32px"><article class="ann"><h3><a href="/app/sw/announcements">Squet Tales sasa ni SILENT QUALITY</a></h3><time class="sm">Desemba 2026</time><p>Kuanzia mwanzoni mwa Desemba 2026, kampuni iliyokuwa ikiitwa Squet Tales (silent quality under extreme talent) sasa inaitwa SILENT QUALITY. Mabadiliko haya yamefanywa na mwanzilishi na mmiliki wetu, John Joseph, ili kurahisisha ufikiaji wa huduma zetu na kuondoa mkanganyiko wa taarifa za chapa. Ukiliona jina Squet Tales mahali popote, ni sisi hao hao.</p></article></div>
+<a class="btn s" style="margin-top:32px" href="/app/sw/announcements">Matangazo yote</a></div></section>
+<section class="sec alt" id="faq-sw" aria-labelledby="faq-h-sw"><div class="wrap"><h2 id="faq-h-sw">Maswali yanayoulizwa mara kwa mara</h2><p class="lead">Majibu ya maswali ya kawaida.</p><div class="faq"><details><summary><h3>SILENT QUALITY ni nini?</h3></summary><p>Silent Quality ni kampuni ya teknolojia inayobuni na kutengeneza programu na suluhisho za kidijitali. Kuanzia usanifu wa UI/UX hadi mifumo kamili, tunajenga vitu vinavyofanya kazi vizuri na vinavyopendeza kuvitumia.</p></details><details><summary><h3>Tales Player ni nini?</h3></summary><p>Mfumo wa burudani wa kucheza video na sauti zilizo kwenye kifaa chako, na pia kutiririsha maudhui ya mtandaoni yanayochapishwa na Silent Studio.</p></details><details><summary><h3>Silent Studio ni nini?</h3></summary><p>Studio yetu ya ubunifu: video za kidijitali, utengenezaji wa sauti, UI/UX, usanifu wa muonekano na michoro.</p></details><details><summary><h3>Tales Studio ni nini?</h3></summary><p>Mfumo wa kidijitali kwa watangazaji wa kuweka matangazo maalum yanayofikishwa ndani ya Tales Player.</p></details><details><summary><h3>Kwa nini Squet Tales ikawa SILENT QUALITY?</h3></summary><p>Kuanzia mwanzoni mwa Desemba 2026, kampuni iliyokuwa ikiitwa Squet Tales (silent quality under extreme talent) sasa inaitwa SILENT QUALITY. Mabadiliko haya yamefanywa na mwanzilishi na mmiliki wetu, John Joseph, ili kurahisisha ufikiaji wa huduma zetu na kuondoa mkanganyiko wa taarifa za chapa. Ukiliona jina Squet Tales mahali popote, ni sisi hao hao.</p></details><details><summary><h3>SILENT QUALITY inaweza kufanya nini?</h3></summary><p>Programu, video, usanifu na sauti: mambo manne tunayoyafanya ndani ya nyumba, na yanafanya kazi vizuri zaidi yakiwa pamoja.</p></details><details><summary><h3>Nani alianzisha SILENT QUALITY?</h3></summary><p>SILENT QUALITY ilianzishwa na inamilikiwa na John Joseph.</p></details></div></div></section>
+<section class="sec" id="contact-sw" aria-labelledby="cta-sw"><div class="wrap"><div class="cta"><div><h2 id="cta-sw">Tuzungumze.</h2><p>Una mradi wa programu, video, sauti au usanifu? Tuambie unachotaka kutengeneza, tutaanzia hapo.</p></div>
+<a class="btn" href="/app/sw/contact">Wasiliana nasi</a></div></div></section>
+</main>
+<footer class="ft"><div class="wrap"><div class="grid"><div><svg class="em" viewBox="0 0 100 100" role="img" aria-label="SILENT QUALITY"><use href="#sq-emblem" width="100" height="100"/></svg></div>
+<nav aria-label="Kampuni"><p class="fh">Kampuni</p><ul><li><a href="/app/sw/about">Kuhusu Sisi</a></li><li><a href="/app/sw/capabilities">Uwezo Wetu</a></li><li><a href="/app/sw/insights">Maarifa</a></li><li><a href="/app/sw/faq">Maswali yanayoulizwa mara kwa mara</a></li><li><a href="/app/sw/press">Vyombo vya habari</a></li><li><a href="/app/sw/security">Usalama</a></li><li><a href="/app/sw/accessibility">Ufikivu</a></li><li><a href="/app/sw/announcements">Matangazo</a></li><li><a href="/app/sw/changelog">Masasisho ya bidhaa</a></li><li><a href="/app/sw/contact">Wasiliana Nasi</a></li></ul></nav>
+<nav aria-label="Kisheria"><p class="fh">Kisheria</p><ul><li><a href="/app/sw/privacy">Sera ya faragha</a></li><li><a href="/app/sw/terms">Masharti ya huduma</a></li><li><a href="/app/sw/cookies">Sera ya vidakuzi</a></li><li><a href="/app/sw/licenses">Leseni za wengine</a></li><li><a href="/app/sw/copyright">Hakimiliki</a></li><li><a href="/app/sw/sitemap">Ramani ya tovuti</a></li></ul></nav></div>
+<hr><p class="sm">© 2026 SILENT QUALITY. Haki zote zimehifadhiwa.</p></div></footer>
+</div>
+<script>
+(function(){var d=document,h=d.documentElement,T={"en": ["SILENT QUALITY | Quality in every detail – Technology", "SILENT QUALITY is a Tanzanian technology company building software, video, UI/UX design and audio. Home of Tales Player, Silent Studio and Tales Studio."], "sw": ["SILENT QUALITY | Ubora katika kila undani – Teknolojia", "SILENT QUALITY ni kampuni ya teknolojia ya Tanzania inayounda programu, video, usanifu wa UI/UX na sauti. Makao ya Tales Player, Silent Studio na Tales Studio."]};
+function rd(k){try{return JSON.parse(localStorage.getItem('flutter.'+k))}catch(e){return null}}
+function wr(k,v){try{localStorage.setItem('flutter.'+k,JSON.stringify(v))}catch(e){}}
+function qa(s){return d.querySelectorAll(s)}
+function th(m,s){m=m==='dark'||m==='light'?m:'system';
+m==='system'?h.removeAttribute('data-theme'):h.setAttribute('data-theme',m);
+qa('[data-th]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.th===m)});
+if(s)wr('sq_theme',m)}
+function lg(l,s,p){qa('.lang-root').forEach(function(e){e.hidden=e.lang!==l});
+h.lang=l;d.title=T[l][0];d.querySelector('meta[name=description]').content=T[l][1];
+qa('[data-lg]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lg===l)});
+if(s)wr('sq_lang',l);if(p)history.pushState(null,'',l==='sw'?'/sw/':'/')}
+d.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+if(b.dataset.th)th(b.dataset.th,1);
+else if(b.dataset.lg)lg(b.dataset.lg,1,1);
+else if(b.classList.contains('burger')){var m=b.closest('header').querySelector('.menu'),o=m.classList.toggle('open');
+b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?b.dataset.c:b.dataset.o)}});
+d.addEventListener('keydown',function(e){if(e.key==='Escape')qa('.menu.open').forEach(function(m){m.classList.remove('open');
+var b=m.closest('header').querySelector('.burger');b.setAttribute('aria-expanded',false);b.setAttribute('aria-label',b.dataset.o);b.focus()})});
+addEventListener('popstate',function(){lg(location.pathname.indexOf('/sw')===0?'sw':'en')});
+th(rd('sq_theme'));lg(h.lang)})();
+</script>
+</body>
+</html>

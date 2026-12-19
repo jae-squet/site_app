@@ -1,0 +1,12 @@
+# SILENT QUALITY – Netlify redirects (order matters: first match wins)
+# 1) Flutter Web app lives under /app/  (flutter build web --base-href /app/)
+/app          /app/             301
+/app/*        /app/index.html   200
+
+# 2) Old Flutter URLs (app used to live at the site root) -> new home under /app/
+/en           /                 301
+/en/:page     /app/en/:page     301
+/en/:a/:b     /app/en/:a/:b     301
+/sw/:page     /app/sw/:page     301
+/sw/:a/:b     /app/sw/:a/:b     301
+# /  and  /sw/  are the static landing pages (index.html, sw/index.html)

@@ -1,0 +1,21 @@
+# SILENT QUALITY
+
+> SILENT QUALITY is a technology company that designs and builds software and digital solutions. From UI/UX design to complete digital systems, we make things that work well and feel good to use.
+
+SILENT QUALITY is a technology company working in creative design and the making of digital software and solutions. We are strong in UI and UX design and in building digital systems, and we do not stop at code: we also produce video, audio and graphics for our own products. So we know what it takes to get from a first idea to a person tapping a button.
+
+## Products
+- [Tales Player](https://silentquality.netlify.app/app/en/products/tales-player): An entertainment system that plays the video and audio on your device and streams online content published by Silent Studio.
+- [Silent Studio](https://silentquality.netlify.app/app/en/products/silent-studio): Our creative studio: digital video, audio production, UI/UX and visual design, and graphics.
+- [Tales Studio](https://silentquality.netlify.app/app/en/products/tales-studio): A digital system for advertisers to place custom ads that are delivered inside Tales Player.
+
+## Company
+- [About](https://silentquality.netlify.app/app/en/about): We build software and digital solutions, and we run a small ecosystem of our own. Tales Player plays and streams video and audio. Silent Studio makes the content and the design. Tales Studio lets advertisers reach the people using Tales Player. Each one makes the others stronger.
+- [Capabilities](https://silentquality.netlify.app/app/en/capabilities): Software, video, design and audio: four things we do in-house, and they work best together.
+- [Insights](https://silentquality.netlify.app/app/en/insights): Short notes on how we think when we build, make and design.
+- [Announcements](https://silentquality.netlify.app/app/en/announcements): Squet Tales is now SILENT QUALITY
+- [Contact](https://silentquality.netlify.app/app/en/contact)
+
+## Languages
+- English: https://silentquality.netlify.app/
+- Kiswahili: https://silentquality.netlify.app/sw/

@@ -1,0 +1,383 @@
+{
+  "version": 1,
+  "languages": [
+    "en",
+    "sw"
+  ],
+  "defaultLanguage": "en",
+  "brand": "SILENT QUALITY",
+  "pages": [
+    {
+      "path": "",
+      "titleKey": "seoHomeTitle",
+      "brandSuffix": false,
+      "descriptionKey": "heroBody",
+      "status": "ready",
+      "type": "WebPage",
+      "priority": 1.0,
+      "changefreq": "weekly"
+    },
+    {
+      "path": "products",
+      "titleKey": "navProducts",
+      "status": "draft",
+      "type": "CollectionPage",
+      "parent": "",
+      "priority": 0.8,
+      "changefreq": "weekly",
+      "description": {
+        "en": "Explore the digital products SILENT QUALITY is building, with their status and what each one is designed to do.",
+        "sw": "Tazama bidhaa za kidijitali ambazo SILENT QUALITY inazijenga, hali ya kila moja na kile ilichobuniwa kufanya."
+      }
+    },
+    {
+      "path": "about",
+      "titleKey": "aboutTitle",
+      "brandSuffix": false,
+      "status": "draft",
+      "type": "AboutPage",
+      "parent": "",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "description": {
+        "en": "Learn who SILENT QUALITY is, what we believe and the values that shape how we design and build digital products.",
+        "sw": "Jifunze SILENT QUALITY ni nani, tunachoamini na maadili yanayoongoza jinsi tunavyobuni na kujenga bidhaa za kidijitali."
+      }
+    },
+    {
+      "path": "capabilities",
+      "titleKey": "navCapabilities",
+      "status": "ready",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.8,
+      "changefreq": "monthly",
+      "description": {
+        "en": "Software development, digital product development, technology innovation, creative technology and digital experiences from SILENT QUALITY.",
+        "sw": "Uundaji wa programu, bidhaa za kidijitali, ubunifu wa teknolojia, teknolojia ya ubunifu na uzoefu wa kidijitali kutoka SILENT QUALITY."
+      }
+    },
+    {
+      "path": "contact",
+      "titleKey": "navContact",
+      "status": "draft",
+      "type": "ContactPage",
+      "parent": "",
+      "priority": 0.7,
+      "changefreq": "yearly",
+      "description": {
+        "en": "Get in touch with SILENT QUALITY about a project, a question or an idea using our contact form.",
+        "sw": "Wasiliana na SILENT QUALITY kuhusu mradi, swali au wazo kwa kutumia fomu yetu ya mawasiliano."
+      }
+    },
+    {
+      "path": "faq",
+      "titleKey": "faqTitle",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.5,
+      "changefreq": "monthly",
+      "description": {
+        "en": "Answers to common questions about SILENT QUALITY, our products and how to work with us.",
+        "sw": "Majibu ya maswali ya kawaida kuhusu SILENT QUALITY, bidhaa zetu na jinsi ya kufanya kazi nasi."
+      }
+    },
+    {
+      "path": "insights",
+      "titleKey": "navInsights",
+      "status": "draft",
+      "type": "CollectionPage",
+      "parent": "",
+      "priority": 0.7,
+      "changefreq": "weekly",
+      "description": {
+        "en": "Articles from SILENT QUALITY on technology, design and building digital products.",
+        "sw": "Makala kutoka SILENT QUALITY kuhusu teknolojia, ubunifu na kujenga bidhaa za kidijitali."
+      }
+    },
+    {
+      "path": "press",
+      "titleKey": "linkPress",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "description": {
+        "en": "Company information, boilerplate and brand assets for journalists and partners writing about SILENT QUALITY.",
+        "sw": "Taarifa za kampuni, maelezo ya kawaida na nembo kwa waandishi wa habari na washirika wanaoandika kuhusu SILENT QUALITY."
+      }
+    },
+    {
+      "path": "security",
+      "titleKey": "linkSecurity",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.4,
+      "changefreq": "yearly",
+      "description": {
+        "en": "How SILENT QUALITY protects its website and products, and how to report a security issue responsibly.",
+        "sw": "Jinsi SILENT QUALITY inavyolinda tovuti na bidhaa zake, na jinsi ya kuripoti tatizo la kiusalama kwa uwajibikaji."
+      }
+    },
+    {
+      "path": "accessibility",
+      "titleKey": "linkAccessibility",
+      "status": "ready",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.4,
+      "changefreq": "yearly",
+      "description": {
+        "en": "How SILENT QUALITY is working to make this website usable by everyone, and how to tell us about any accessibility problem.",
+        "sw": "Jinsi SILENT QUALITY inavyofanya kazi kuhakikisha tovuti hii inatumika na kila mtu, na jinsi ya kutujulisha tatizo la ufikivu."
+      }
+    },
+    {
+      "path": "sitemap",
+      "titleKey": "linkSitemap",
+      "status": "ready",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.2,
+      "changefreq": "monthly",
+      "description": {
+        "en": "A list of every page on the SILENT QUALITY website, grouped by topic, in English and Kiswahili.",
+        "sw": "Orodha ya kila ukurasa wa tovuti ya SILENT QUALITY, iliyopangwa kwa mada, kwa Kiingereza na Kiswahili."
+      }
+    },
+    {
+      "path": "changelog",
+      "titleKey": "linkChangelog",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "monthly",
+      "description": {
+        "en": "Notable updates to SILENT QUALITY products and this website, newest first.",
+        "sw": "Masasisho muhimu ya bidhaa za SILENT QUALITY na tovuti hii, ya hivi karibuni kwanza."
+      }
+    },
+    {
+      "path": "announcements",
+      "titleKey": "linkAnnouncements",
+      "status": "draft",
+      "type": "CollectionPage",
+      "parent": "",
+      "priority": 0.4,
+      "changefreq": "weekly",
+      "description": {
+        "en": "Company news and announcements from SILENT QUALITY, including product and website updates.",
+        "sw": "Habari na matangazo ya kampuni kutoka SILENT QUALITY, ikiwemo masasisho ya bidhaa na tovuti."
+      }
+    },
+    {
+      "path": "privacy",
+      "titleKey": "linkPrivacy",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "description": {
+        "en": "How SILENT QUALITY collects, uses and protects personal information on this website.",
+        "sw": "Jinsi SILENT QUALITY inavyokusanya, kutumia na kulinda taarifa binafsi kwenye tovuti hii."
+      }
+    },
+    {
+      "path": "terms",
+      "titleKey": "linkTerms",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "description": {
+        "en": "The terms that apply when you use the SILENT QUALITY website and services.",
+        "sw": "Masharti yanayotumika unapotumia tovuti na huduma za SILENT QUALITY."
+      }
+    },
+    {
+      "path": "cookies",
+      "titleKey": "linkCookies",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "description": {
+        "en": "How the SILENT QUALITY website uses cookies and similar technologies, and how to control them.",
+        "sw": "Jinsi tovuti ya SILENT QUALITY inavyotumia vidakuzi na teknolojia zinazofanana, na jinsi ya kuvidhibiti."
+      }
+    },
+    {
+      "path": "licenses",
+      "titleKey": "linkLicenses",
+      "status": "ready",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.2,
+      "changefreq": "monthly",
+      "description": {
+        "en": "The open-source software and licenses behind the SILENT QUALITY website.",
+        "sw": "Programu huria na leseni zilizo nyuma ya tovuti ya SILENT QUALITY."
+      }
+    },
+    {
+      "path": "copyright",
+      "titleKey": "linkCopyright",
+      "status": "draft",
+      "type": "WebPage",
+      "parent": "",
+      "priority": 0.3,
+      "changefreq": "yearly",
+      "description": {
+        "en": "Copyright information for the content, design and brand of SILENT QUALITY.",
+        "sw": "Taarifa za hakimiliki za maudhui, muundo na chapa ya SILENT QUALITY."
+      }
+    }
+  ],
+  "collections": [
+    {
+      "prefix": "products",
+      "source": "products",
+      "parent": "products",
+      "kind": "product"
+    },
+    {
+      "prefix": "insights",
+      "source": "articles",
+      "parent": "insights",
+      "kind": "article"
+    }
+  ],
+  "system": [
+    {
+      "path": "search",
+      "titleKey": "searchTitle",
+      "descriptionKey": "searchPrompt"
+    },
+    {
+      "path": "offline",
+      "titleKey": "offlineTitle",
+      "descriptionKey": "offlineBody"
+    },
+    {
+      "path": "network-error",
+      "titleKey": "networkTitle",
+      "descriptionKey": "networkBody"
+    },
+    {
+      "path": "maintenance",
+      "titleKey": "maintenanceTitle",
+      "descriptionKey": "maintenanceBody"
+    }
+  ],
+  "errorCodes": [
+    "400",
+    "401",
+    "403",
+    "404",
+    "408",
+    "429",
+    "500",
+    "502",
+    "503",
+    "504"
+  ],
+  "linkGroups": [
+    {
+      "labelKey": "sitemapMain",
+      "links": [
+        {
+          "path": "",
+          "labelKey": "navHome"
+        },
+        {
+          "path": "products",
+          "labelKey": "navProducts"
+        },
+        {
+          "path": "about",
+          "labelKey": "navAbout"
+        },
+        {
+          "path": "capabilities",
+          "labelKey": "navCapabilities"
+        },
+        {
+          "path": "insights",
+          "labelKey": "navInsights"
+        },
+        {
+          "path": "faq",
+          "labelKey": "faqTitle"
+        },
+        {
+          "path": "contact",
+          "labelKey": "navContact"
+        }
+      ]
+    },
+    {
+      "labelKey": "footerCompany",
+      "links": [
+        {
+          "path": "press",
+          "labelKey": "linkPress"
+        },
+        {
+          "path": "security",
+          "labelKey": "linkSecurity"
+        },
+        {
+          "path": "accessibility",
+          "labelKey": "linkAccessibility"
+        },
+        {
+          "path": "announcements",
+          "labelKey": "linkAnnouncements"
+        },
+        {
+          "path": "changelog",
+          "labelKey": "linkChangelog"
+        }
+      ]
+    },
+    {
+      "labelKey": "footerLegal",
+      "links": [
+        {
+          "path": "privacy",
+          "labelKey": "linkPrivacy"
+        },
+        {
+          "path": "terms",
+          "labelKey": "linkTerms"
+        },
+        {
+          "path": "cookies",
+          "labelKey": "linkCookies"
+        },
+        {
+          "path": "licenses",
+          "labelKey": "linkLicenses"
+        },
+        {
+          "path": "copyright",
+          "labelKey": "linkCopyright"
+        }
+      ]
+    }
+  ],
+  "nav": [
+    "products",
+    "about",
+    "capabilities",
+    "insights",
+    "contact"
+  ]
+}

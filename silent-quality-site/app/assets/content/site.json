@@ -1,0 +1,16 @@
+{
+  "_note": "Mirror of lib/core/content/site_content.dart (a Dart test keeps them identical). Every entry is a PLACEHOLDER until the company supplies real content; placeholders are never indexed.",
+  "products": [
+    { "id": "placeholder-product-1", "isPlaceholder": true, "name": { "en": "Product name", "sw": "Jina la bidhaa" }, "shortDescription": { "en": "A short product description will appear here.", "sw": "Maelezo mafupi ya bidhaa yataonekana hapa." } },
+    { "id": "placeholder-product-2", "isPlaceholder": true, "name": { "en": "Product name", "sw": "Jina la bidhaa" }, "shortDescription": { "en": "A short product description will appear here.", "sw": "Maelezo mafupi ya bidhaa yataonekana hapa." } },
+    { "id": "placeholder-product-3", "isPlaceholder": true, "name": { "en": "Product name", "sw": "Jina la bidhaa" }, "shortDescription": { "en": "A short product description will appear here.", "sw": "Maelezo mafupi ya bidhaa yataonekana hapa." } }
+  ],
+  "articles": [
+    { "id": "placeholder-article-1", "isPlaceholder": true, "title": { "en": "Article title", "sw": "Kichwa cha makala" }, "category": { "en": "Category", "sw": "Kategoria" } },
+    { "id": "placeholder-article-2", "isPlaceholder": true, "title": { "en": "Article title", "sw": "Kichwa cha makala" }, "category": { "en": "Category", "sw": "Kategoria" } },
+    { "id": "placeholder-article-3", "isPlaceholder": true, "title": { "en": "Article title", "sw": "Kichwa cha makala" }, "category": { "en": "Category", "sw": "Kategoria" } }
+  ],
+  "announcements": [
+    { "id": "placeholder-announcement-1", "isPlaceholder": true, "title": { "en": "Announcement title", "sw": "Kichwa cha tangazo" } }
+  ]
+}
